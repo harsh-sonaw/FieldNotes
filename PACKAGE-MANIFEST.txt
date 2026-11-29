@@ -1,0 +1,14 @@
+FIELDNOTES — WEBSITE PACKAGE
+
+Open index.html to launch the local website.
+
+Main files:
+- index.html: application shell and site navigation
+- styles.css: responsive design system and interaction styling
+- app.js: routing, carousel, reveal, search, progress and study planner interactions
+- data.js / data.json: full syllabus content extracted and structured from the source PDF
+- assets/mark.svg: studio mark
+- architecture_design_study_syllabus.pdf: source syllabus PDF
+- previews/: screenshots of all nine site pages and mobile interior view
+
+The site has no backend or install step. Topic and weekly progress are saved in browser local storage.

@@ -1,0 +1,621 @@
+{
+  "title": "Architecture & Design Study Studio",
+  "subtitle": "A practical learning studio for the built environment",
+  "sections": [
+    {
+      "number": 1,
+      "title": "Exterior Architecture",
+      "intro": "Study the building as a complete external composition: its relationship with the site, climate, context, structure, materials, landscape, and public realm.",
+      "groups": [
+        {
+          "title": "A. Architectural fundamentals and design language",
+          "items": [
+            "Evolution of architecture: traditional, classical, modern, contemporary, regional, and vernacular approaches.",
+            "Architectural styles and their defining forms, proportions, materials, details, and spatial qualities.",
+            "Design principles: scale, proportion, balance, rhythm, hierarchy, symmetry, asymmetry, unity, contrast, and visual emphasis.",
+            "Form development: massing, solid-void relationship, building articulation, façade composition, and volumetric studies.",
+            "Human scale, approach sequence, entrance design, circulation, views, and visual connections."
+          ]
+        },
+        {
+          "title": "B. Site planning and context",
+          "items": [
+            "Site survey: plot dimensions, levels, contours, boundaries, existing trees, utilities, and adjoining development.",
+            "Context study: neighbourhood character, surrounding building heights, street edges, views, noise, privacy, and access.",
+            "Orientation, sun path, prevailing winds, rainfall, drainage patterns, and microclimate.",
+            "Site zoning: building footprint, setbacks, access, parking, services, open spaces, and landscape zones.",
+            "Vehicular and pedestrian circulation, universal access, service access, fire tender access, and safe entry/exit."
+          ]
+        },
+        {
+          "title": "C. Building envelope and façade design",
+          "items": [
+            "Façade composition: openings, solid walls, projections, recesses, balconies, terraces, screens, and shading devices.",
+            "Window design: size, position, sill and lintel levels, glazing, ventilation, daylight, views, and privacy.",
+            "External shading: chajjas, fins, louvers, jaalis, pergolas, balconies, and overhangs.",
+            "Roof forms: flat, pitched, sloped, terrace, green roof, and roof drainage principles.",
+            "Building envelope performance: heat gain, air leakage, water penetration, thermal insulation, and acoustic control."
+          ]
+        },
+        {
+          "title": "D. Exterior materials and construction",
+          "items": [
+            "External plaster, exposed concrete, brick, stone, cladding, tiles, metal, glass, timber, and composite panels.",
+            "Weather resistance, durability, corrosion, UV exposure, maintenance, fire performance, and material compatibility.",
+            "Façade fixing systems, expansion joints, waterproofing, sealants, flashings, drip courses, and edge details.",
+            "Balcony, parapet, railing, staircase, ramp, compound wall, gate, and entrance canopy details.",
+            "External paint systems, textures, surface preparation, and maintenance planning."
+          ]
+        },
+        {
+          "title": "E. Landscape and outdoor spaces",
+          "items": [
+            "Landscape design fundamentals: softscape, hardscape, levels, edges, focal points, and outdoor rooms.",
+            "Native and climate-appropriate planting, shade trees, ground covers, biodiversity, and low-water landscapes.",
+            "Stormwater management: permeable paving, rain gardens, recharge areas, swales, and rainwater harvesting.",
+            "Courtyards, verandahs, decks, patios, terraces, outdoor seating, and transition spaces.",
+            "Landscape lighting, irrigation, site furniture, safety, and maintenance."
+          ]
+        },
+        {
+          "title": "F. Exterior drawings and presentation",
+          "items": [
+            "Site plan, roof plan, floor plans, elevations, sections, and key wall sections.",
+            "Façade material palette, colour scheme, 3D massing, perspective views, and rendered elevations.",
+            "External detail drawings: window, sill, parapet, balcony, canopy, railing, cladding, and roof edge.",
+            "Prepare an exterior material schedule and coordinate façade elements with structure and services."
+          ]
+        }
+      ],
+      "shortIntro": "Read buildings from the site outward: context, massing, envelope, material, landscape and construction."
+    },
+    {
+      "number": 2,
+      "title": "Interior Designing",
+      "intro": "Develop interiors that are functional, comfortable, accessible, maintainable, and visually coherent. Begin with user needs and space planning before selecting finishes and décor.",
+      "groups": [
+        {
+          "title": "A. Interior design fundamentals",
+          "items": [
+            "Role and scope of an interior designer; relationship between architecture, interiors, furniture, and services.",
+            "Elements of design: space, line, form, shape, colour, texture, pattern, light, and material.",
+            "Principles: balance, rhythm, emphasis, proportion, scale, harmony, unity, contrast, and repetition.",
+            "Space planning, zoning, circulation, adjacency, privacy, flexibility, and storage planning.",
+            "Ergonomics, anthropometrics, reach ranges, clearances, accessibility, and user comfort.",
+            "Design process: client brief, user profile, site measurement, concept, mood board, design development, and presentation."
+          ]
+        },
+        {
+          "title": "B. Interior styles and visual language",
+          "items": [
+            "Minimalist, modern, contemporary, Scandinavian, industrial, mid-century modern, traditional, transitional, and eclectic styles.",
+            "Indian contemporary, regional and vernacular influences, craft, textiles, and cultural context.",
+            "How to analyse a style through form, colour, material, furniture, lighting, detailing, and decoration.",
+            "Developing a consistent concept and translating it into a material and colour palette."
+          ]
+        },
+        {
+          "title": "C. Colour, materials and finishes",
+          "items": [
+            "Colour wheel, hue, value, saturation, warm and cool colours, contrast, colour psychology, and colour schemes.",
+            "Wood, plywood, MDF, HDF, HDHMR, particle board, blockboard, and engineered wood: properties and applications.",
+            "Laminate, acrylic, veneer, PU, melamine, polish, edge banding, and surface preparation.",
+            "Natural stone, marble, granite, quartz, ceramic tiles, vitrified tiles, and tile layout considerations.",
+            "Glass, mirrors, metals, fabrics, leather, wallpaper, wall panels, paint, texture, and decorative finishes.",
+            "Material selection based on cost, durability, moisture, cleaning, repairability, indoor air quality, and lifecycle."
+          ]
+        },
+        {
+          "title": "D. Furniture and built-in storage",
+          "items": [
+            "Furniture typologies, dimensions, anthropometrics, circulation clearances, and functional reach.",
+            "Modular kitchen: work triangle, work zones, counter heights, storage modules, appliances, and plumbing/electrical coordination.",
+            "Wardrobes: hanging, shelves, drawers, lofts, accessories, shutters, sliding systems, and internal layouts.",
+            "Beds, headboards, side tables, dressing units, study tables, TV units, crockery units, shoe racks, and display units.",
+            "Furniture construction: carcass, shutters, joinery, hardware, hinges, channels, handles, supports, and fixing methods.",
+            "Loose furniture selection, upholstery, ergonomics, maintenance, and procurement."
+          ]
+        },
+        {
+          "title": "E. Lighting and electrical planning",
+          "items": [
+            "Daylight and artificial lighting; ambient, task, accent, decorative, and feature lighting.",
+            "Lighting levels and uniformity; glare control; colour temperature (Kelvin), colour rendering, and beam angles.",
+            "Downlights, spotlights, track lights, pendants, chandeliers, wall lights, LED strips, profiles, and cove lighting.",
+            "Lighting layout, switching groups, dimming, controls, emergency lighting, and coordination with ceiling design.",
+            "Electrical points, switchboards, data points, appliance loads, dedicated circuits, and safety coordination."
+          ]
+        },
+        {
+          "title": "F. Ceilings, walls, floors and soft furnishings",
+          "items": [
+            "Gypsum board, POP, grid ceilings, access panels, cove details, suspended ceilings, and service coordination.",
+            "Wall panelling, fluted panels, partitions, glazing, wallpaper, paint, cladding, and acoustic treatments.",
+            "Flooring: tile, stone, timber, laminate, vinyl, carpet, terrazzo, and transition details.",
+            "Skirting, thresholds, expansion joints, floor levels, wet-area slopes, and waterproofing interfaces.",
+            "Curtains, blinds, rugs, cushions, upholstery, and acoustic soft finishes."
+          ]
+        },
+        {
+          "title": "G. Room-wise residential interior planning",
+          "items": [
+            "Living and dining: seating layouts, focal points, TV viewing distance, circulation, storage, and lighting.",
+            "Bedrooms: bed clearances, wardrobe access, dressing, study corners, privacy, and layered lighting.",
+            "Kitchens: workflow, storage, work surfaces, ventilation, appliance integration, and wet/dry zones.",
+            "Bathrooms: fixture layout, clearances, anti-skid flooring, ventilation, waterproofing, and accessible options.",
+            "Entry foyer, passage, utility, balcony, pooja space, children's room, and work-from-home spaces."
+          ]
+        },
+        {
+          "title": "H. Technical drawings, execution and management",
+          "items": [
+            "Furniture layout, flooring layout, reflected ceiling plan, electrical and lighting plan, plumbing plan, and wall elevations.",
+            "Kitchen, wardrobe, TV unit, vanity, bed, and custom furniture working drawings with dimensions and sections.",
+            "Joinery details, hardware schedules, material/finish schedules, door schedules, and specification notes.",
+            "BOQ, quantity take-off, cost estimate, procurement schedule, contractor scope, and variation tracking.",
+            "Site measurement, setting out, mock-ups, sample approvals, workmanship checks, snagging, handover, and maintenance manual."
+          ]
+        }
+      ],
+      "shortIntro": "Create interiors that are functional, comfortable, accessible, maintainable and visually coherent."
+    },
+    {
+      "number": 3,
+      "title": "Building Bye-Laws",
+      "intro": "Learn how planning controls shape what can legally be built. Study the rules for the specific local authority and project location; do not rely on old summaries or rules from another city.",
+      "groups": [
+        {
+          "title": "A. Regulatory framework and approvals",
+          "items": [
+            "Difference between planning regulations, development-control regulations, building bye-laws, national codes, and local authority conditions.",
+            "Applicable planning authority, development plan, land-use zoning, reservations, road proposals, and plot status.",
+            "Development permission, building plan approval, commencement certificate, plinth checking, completion certificate, and occupancy certificate.",
+            "Role of architect, licensed professionals, structural engineer, fire consultant, service consultants, and approving authority.",
+            "Reading official regulations: definitions, applicability, tables, notes, exceptions, amendments, and transitional provisions."
+          ]
+        },
+        {
+          "title": "B. Land, plot and planning controls",
+          "items": [
+            "Permitted land use, occupancy classification, plot area, plot frontage, access, road width, and subdivision controls.",
+            "Building line, plot boundary, front/side/rear margins, setbacks, and open spaces.",
+            "Ground coverage, floor space index (FSI/FAR), premium or additional FSI where applicable, and calculation methodology.",
+            "Built-up area, carpet area, balcony, refuge, service areas, parking areas, and other area definitions as per applicable rules.",
+            "Height restrictions, road width relationships, airport/defence/heritage restrictions, and special site constraints."
+          ]
+        },
+        {
+          "title": "C. Building form, access and circulation",
+          "items": [
+            "Permissible building height, storey definitions, floor-to-floor height, and floor-level controls.",
+            "Basements, podiums, stilt floors, terraces, lofts, mezzanines, and service floors.",
+            "Staircases: width, riser, tread, landing, headroom, handrails, and number/location of exits.",
+            "Lifts, lift lobbies, corridors, passages, ramps, and accessible routes.",
+            "Parking standards, parking layouts, driveway widths, turning radii, and accessible parking."
+          ]
+        },
+        {
+          "title": "D. Life safety, fire and accessibility",
+          "items": [
+            "Occupancy classification and implications for residential, business, assembly, educational, institutional, and industrial uses.",
+            "Means of egress, travel distance, exit capacity, exit signage, emergency lighting, and protected staircases.",
+            "Fire access, fire-fighting provisions, fire lifts, refuge areas, fire doors, shafts, and compartmentation as applicable.",
+            "Barrier-free design: accessible entrance, ramp, handrails, door clearances, toilets, lifts, tactile cues, and signage.",
+            "Coordination with applicable fire-service requirements and accessibility standards."
+          ]
+        },
+        {
+          "title": "E. Light, ventilation, sanitation and services",
+          "items": [
+            "Minimum requirements for habitable rooms, kitchens, bathrooms, toilets, and ventilation as applicable.",
+            "Natural light, ventilation openings, shafts, ducts, and service access.",
+            "Water supply, sewage disposal, stormwater drainage, rainwater harvesting, and solid-waste provisions.",
+            "Electrical rooms, transformer/DG areas, meter rooms, service shafts, plumbing shafts, and equipment clearances.",
+            "Acoustic, health, hygiene, and environmental requirements relevant to building occupancy."
+          ]
+        },
+        {
+          "title": "F. Practical bye-law study method",
+          "items": [
+            "Identify the exact plot location, survey number, authority, land use, road width, and building occupancy.",
+            "Download the latest official regulation and amendments from the relevant authority's website.",
+            "Create a clause-wise checklist for plot controls, FSI, margins, height, parking, fire, access, and services.",
+            "Prepare a compliance matrix showing rule reference, design response, drawing reference, and status.",
+            "Cross-check calculations and interpretations with the approving authority and qualified local professionals."
+          ]
+        }
+      ],
+      "shortIntro": "Understand planning controls and statutory checks for the exact project location and authority."
+    },
+    {
+      "number": 4,
+      "title": "Sustainable Architecture",
+      "intro": "Understand sustainability as a whole-building and whole-life approach: reduce environmental impact while supporting occupant health, resilience, affordability, and long-term performance.",
+      "groups": [
+        {
+          "title": "A. Sustainability fundamentals",
+          "items": [
+            "Environmental, social, and economic dimensions of sustainability.",
+            "Climate change, resource depletion, biodiversity, pollution, urban heat island, and water stress.",
+            "Life-cycle thinking: extraction, manufacturing, transport, construction, operation, maintenance, reuse, and end of life.",
+            "Embodied carbon versus operational carbon; whole-life carbon concepts.",
+            "Regenerative design, circular economy, Cradle-to-Cradle thinking, reuse, repair, and upcycling."
+          ]
+        },
+        {
+          "title": "B. Site and ecological planning",
+          "items": [
+            "Site sensitivity, existing vegetation, soil, water bodies, topography, and ecological connections.",
+            "Compact planning, mixed use, walkability, public transport access, and reduced car dependency.",
+            "Preserving trees, native planting, biodiversity, habitat creation, and soil protection.",
+            "Low-impact development, permeable surfaces, rain gardens, bioswales, and stormwater retention.",
+            "Heat-island mitigation through shade, cool surfaces, vegetation, and reduced exposed hardscape."
+          ]
+        },
+        {
+          "title": "C. Sustainable materials and construction",
+          "items": [
+            "Locally available, recycled, reclaimed, rapidly renewable, and responsibly sourced materials.",
+            "Low-carbon concrete, supplementary cementitious materials, recycled steel, and efficient structural design.",
+            "Material durability, repairability, disassembly, reuse potential, and construction waste reduction.",
+            "Low-VOC paints, adhesives, sealants, formaldehyde-conscious boards, and healthy indoor finishes.",
+            "Construction waste segregation, reuse, recycling, responsible procurement, and site pollution control."
+          ]
+        },
+        {
+          "title": "D. Energy, water and indoor environmental quality",
+          "items": [
+            "Energy demand reduction before adding renewable energy systems.",
+            "Efficient envelope, daylight, natural ventilation, shading, insulation, and airtightness where appropriate.",
+            "Efficient lighting, appliances, pumps, fans, HVAC systems, controls, and energy monitoring.",
+            "Solar photovoltaic systems, solar hot water, and renewable energy integration.",
+            "Water-efficient fixtures, leak detection, rainwater harvesting, greywater reuse, and wastewater treatment.",
+            "Indoor air quality, ventilation, thermal comfort, daylight, views, acoustics, and occupant wellbeing."
+          ]
+        },
+        {
+          "title": "E. Performance assessment and certification",
+          "items": [
+            "Energy modelling basics, thermal comfort, daylight analysis, ventilation analysis, and energy benchmarks.",
+            "Water balance, energy balance, embodied-carbon assessment, and life-cycle assessment concepts.",
+            "Introduction to relevant Indian frameworks and rating systems such as ECBC, Eco-Niwas Samhita, IGBC, GRIHA, and LEED; verify current versions and applicability.",
+            "Post-occupancy evaluation: energy and water bills, occupant feedback, comfort, maintenance, and performance gaps.",
+            "Set measurable project targets and document design decisions and outcomes."
+          ]
+        }
+      ],
+      "shortIntro": "Design for whole-life impact, occupant wellbeing, resilience and responsible resource use."
+    },
+    {
+      "number": 5,
+      "title": "Active & Passive Design",
+      "intro": "Passive strategies use the site, form, envelope, daylight, and natural forces to reduce demand. Active strategies use mechanical, electrical, and control systems to meet comfort and performance needs. Good design coordinates both.",
+      "groups": [
+        {
+          "title": "A. Climate analysis and design response",
+          "items": [
+            "Understand climate zones, temperature range, humidity, rainfall, solar radiation, wind, and seasonal variation.",
+            "Read sun-path diagrams, solar angles, prevailing wind roses, psychrometric charts, and local weather data.",
+            "Identify comfort requirements for different users, spaces, schedules, and building types.",
+            "Develop a climate-response matrix linking each climatic challenge to a design response.",
+            "Study local vernacular buildings for climate-responsive planning, materials, courtyards, and shading."
+          ]
+        },
+        {
+          "title": "B. Passive design strategies",
+          "items": [
+            "Building orientation and massing to manage solar exposure and capture useful breezes.",
+            "Building form, depth, compactness, courtyard planning, atria, and cross-ventilation paths.",
+            "External shading: overhangs, fins, louvers, verandahs, balconies, jaalis, pergolas, and vegetation.",
+            "Daylighting: window-to-wall ratio, orientation, light shelves, skylights, clerestories, glare control, and daylight distribution.",
+            "Natural ventilation: cross ventilation, stack effect, night purging, ventilated roofs, and operable openings.",
+            "Thermal mass, insulation, reflective roofs, cool roofs, cavity walls, and envelope detailing.",
+            "Passive heating and cooling concepts, including solar gain control and evaporative cooling where climate-appropriate.",
+            "Rainwater harvesting, site grading, permeable landscapes, and water-sensitive planning.",
+            "Acoustic planning using site buffers, room zoning, mass, absorption, and façade design."
+          ]
+        },
+        {
+          "title": "C. Active design strategies and building systems",
+          "items": [
+            "Heating, ventilation and air-conditioning (HVAC): system types, zoning, fresh air, filtration, controls, and maintenance.",
+            "Fans and efficient ventilation systems; demand-controlled ventilation where suitable.",
+            "Efficient lighting systems, occupancy/daylight sensors, dimming, and lighting controls.",
+            "Building management systems (BMS), smart controls, sub-metering, and energy monitoring.",
+            "Solar PV, solar thermal, battery storage, inverters, and grid interaction.",
+            "Heat pumps, efficient hot-water systems, pumps, motors, and variable-speed drives.",
+            "Water systems: efficient pumps, treatment, greywater reuse, and automated irrigation controls.",
+            "Fire detection, alarms, emergency power, lifts, and other life-safety systems."
+          ]
+        },
+        {
+          "title": "D. Integrating passive and active strategies",
+          "items": [
+            "Reduce loads through orientation, shading, daylight, insulation, and natural ventilation before sizing equipment.",
+            "Coordinate architectural form and façade design with HVAC, electrical, plumbing, fire, and structural systems.",
+            "Use mixed-mode operation where outdoor conditions allow safe and comfortable natural ventilation.",
+            "Evaluate energy use, comfort, indoor air quality, maintenance, resilience, and lifecycle cost.",
+            "Compare design options through simple calculations, simulation, and post-occupancy feedback."
+          ]
+        },
+        {
+          "title": "E. Design exercises",
+          "items": [
+            "Prepare a sun-path and wind analysis for a selected site.",
+            "Redesign a west-facing room using shading, glazing, ventilation, and material strategies.",
+            "Develop a passive cooling concept for a small bungalow in a warm-humid Indian climate.",
+            "Prepare a systems diagram showing HVAC, lighting, solar PV, water reuse, and controls for a residence.",
+            "Compare a conventional design and a climate-responsive alternative using assumptions and measurable indicators."
+          ]
+        }
+      ],
+      "shortIntro": "Reduce building demand through climate-responsive design, then coordinate efficient building systems."
+    },
+    {
+      "number": 6,
+      "title": "Technical Practice",
+      "intro": "Use technical documentation to communicate design intent clearly to consultants, contractors, vendors, clients, and site teams.",
+      "groups": [
+        {
+          "title": "A. Drawing and coordination skills",
+          "items": [
+            "Architectural plans, sections, elevations, enlarged plans, detail drawings, and schedules.",
+            "Dimensioning, levels, grids, line weights, symbols, legends, north points, scales, and drawing issue/revision control.",
+            "Coordination of architectural drawings with RCC/structural, MEP, fire, landscape, and interior drawings.",
+            "Clash identification, drawing review comments, RFI process, site instructions, and as-built documentation.",
+            "Prepare drawing registers and issue coordinated information for tender, approval, and construction stages."
+          ]
+        },
+        {
+          "title": "B. Software and digital workflows",
+          "items": [
+            "AutoCAD for 2D drafting, detailing, annotation, and drawing management.",
+            "SketchUp or equivalent for conceptual and detailed 3D modelling.",
+            "Enscape, V-Ray, or equivalent for rendering, lighting studies, and visual communication.",
+            "Revit or BIM tools for model-based coordination, schedules, and documentation.",
+            "Photoshop or equivalent for image editing, diagrams, material boards, and presentations.",
+            "Spreadsheets for area statements, BOQs, cost estimates, schedules, and compliance tracking."
+          ]
+        },
+        {
+          "title": "C. Estimation and project delivery",
+          "items": [
+            "Quantity take-off, rate analysis, BOQ structure, specifications, contingencies, and cost comparisons.",
+            "Client brief, scope definition, fee proposal, design stages, approvals, and change management.",
+            "Vendor comparison, sample approval, procurement lead times, site logistics, and material tracking.",
+            "Quality assurance, inspection checklists, snag lists, handover documents, and maintenance guidance.",
+            "Professional ethics, documentation, communication, contracts, and coordination responsibilities."
+          ]
+        }
+      ],
+      "shortIntro": "Translate design intent into coordinated drawings, specifications, estimates and site delivery."
+    },
+    {
+      "number": 7,
+      "title": "Projects & Portfolio",
+      "intro": "Complete projects that combine design thinking with technical resolution. Each project should include a brief, site/user analysis, concept, drawings, material decisions, sustainability response, cost awareness, and a final presentation.",
+      "groups": [
+        {
+          "title": "Project 1 – Residential bungalow / farmhouse",
+          "items": [
+            "Prepare a site analysis: orientation, contours, access, views, vegetation, wind, and sun.",
+            "Develop a client brief, area statement, zoning, concept, plans, sections, elevations, and 3D views.",
+            "Show passive design strategies, landscape and water management, material palette, and bye-law checklist.",
+            "Prepare a key construction detail and outline specification."
+          ]
+        },
+        {
+          "title": "Project 2 – 1BHK / 2BHK residential interior",
+          "items": [
+            "Measure or select a sample apartment and prepare an existing-condition plan.",
+            "Develop furniture layouts, colour palette, material board, lighting plan, ceiling plan, and room elevations.",
+            "Detail a modular kitchen, wardrobe, TV unit, and one custom furniture element.",
+            "Prepare a basic BOQ and execution sequence."
+          ]
+        },
+        {
+          "title": "Project 3 – Small café or studio",
+          "items": [
+            "Study user flow, service flow, accessibility, seating capacity, storage, and staff needs.",
+            "Prepare zoning, furniture plan, lighting plan, material palette, elevations, and 3D views.",
+            "Address ventilation, acoustics, energy-efficient lighting, and durable finishes.",
+            "Prepare a furniture and finishes schedule."
+          ]
+        },
+        {
+          "title": "Project 4 – Climate-responsive redesign",
+          "items": [
+            "Choose an existing room or small building with a comfort or energy problem.",
+            "Analyse orientation, solar exposure, ventilation, shading, and envelope performance.",
+            "Propose passive-first improvements and identify any active systems still required.",
+            "Compare the original and proposed design with diagrams and a simple performance rationale."
+          ]
+        },
+        {
+          "title": "Project 5 – Bye-law compliance exercise",
+          "items": [
+            "Select a hypothetical or real plot and identify the applicable planning authority.",
+            "Collect current official regulations and identify the relevant clauses.",
+            "Prepare a compliance sheet for land use, setbacks, FSI, height, access, parking, fire, and accessibility.",
+            "Show calculations and mark the corresponding information on drawings; have interpretations reviewed by a qualified local professional."
+          ]
+        },
+        {
+          "title": "Portfolio checklist",
+          "items": [
+            "Project brief, user profile, site/context analysis, and design objectives.",
+            "Concept statement, precedent study, diagrams, and design development iterations.",
+            "Plans, sections, elevations, key details, schedules, and annotated drawings.",
+            "Material palette, colour scheme, lighting strategy, and product/specification references.",
+            "Passive and active strategy diagrams, sustainability rationale, and relevant compliance notes.",
+            "3D views, physical/digital model photographs, final presentation boards, and project reflection."
+          ]
+        }
+      ],
+      "shortIntro": "Turn learning into complete, technically resolved portfolio projects."
+    },
+    {
+      "number": 8,
+      "title": "12-Week Roadmap",
+      "intro": "This sequence is a flexible roadmap. Adjust the pace according to work commitments and the depth required. A useful weekly rhythm is: learn the theory, study a precedent, prepare a drawing or diagram, and complete one short review. Week         Study focus                                               Weekly output styles",
+      "groups": [],
+      "shortIntro": "A guided sequence that moves from fundamentals to an integrated residential design project."
+    },
+    {
+      "number": 9,
+      "title": "References & Research",
+      "intro": "latest amendments over third-party summaries.",
+      "groups": [
+        {
+          "title": "Regulations, codes and technical references to investigate",
+          "items": [
+            "National Building Code of India (NBC): consult the applicable edition and relevant parts for building planning, fire and life safety, building services, accessibility, and construction safety.",
+            "Local Development Control and Promotion Regulations / Development Control Regulations and municipal building bye-laws applicable to the project site.",
+            "Development Plan, Regional Plan, zoning regulations, road proposals, and official circulars issued by the relevant planning authority.",
+            "Energy Conservation Building Code (ECBC) and Eco-Niwas Samhita: check current versions, applicability, and local adoption.",
+            "GRIHA, IGBC, and LEED rating-system documentation for sustainability principles and assessment approaches.",
+            "Relevant Indian Standards (IS) and manufacturer technical data for materials, products, fire performance, waterproofing, and installation."
+          ]
+        },
+        {
+          "title": "Design and learning references",
+          "items": [
+            "Architectural case studies and project documentation from reputable architecture practices and publications.",
+            "Building science resources on thermal comfort, daylight, ventilation, acoustics, and building-envelope performance.",
+            "Manufacturer catalogues and technical datasheets for hardware, boards, laminates, lighting, glazing, insulation, and façade systems.",
+            "On-site observation, measured drawings, material libraries, mock-ups, contractor discussions, and post-occupancy feedback."
+          ]
+        },
+        {
+          "title": "Research and documentation template",
+          "items": [
+            "Topic / clause — exact title, source, edition, date and page or clause number.",
+            "Key learning — short explanation in your own words and the design impact.",
+            "Application — where and how it applies in a project; include sketches or photos.",
+            "Verification — official source, consultant confirmation, test data or site observation.",
+            "Output — drawing, calculation, schedule, model, checklist or case study."
+          ]
+        },
+        {
+          "title": "Final reminder",
+          "items": [
+            "A strong designer does not only create attractive images. A strong designer understands people, place, climate, materials, regulations, construction, cost and long-term performance — and can communicate those decisions clearly."
+          ]
+        }
+      ],
+      "shortIntro": "Use authoritative codes, standards, technical sources and a repeatable research method."
+    }
+  ],
+  "roadmap": [
+    {
+      "week": 1,
+      "focus": "Design fundamentals, site analysis and architectural styles",
+      "output": "Analyse one building; prepare a site/context sheet."
+    },
+    {
+      "week": 2,
+      "focus": "Exterior form, façade, envelope and materials",
+      "output": "Prepare elevations and a façade material board."
+    },
+    {
+      "week": 3,
+      "focus": "Interior fundamentals, space planning, ergonomics and styles",
+      "output": "Prepare a residential mood board and furniture plan."
+    },
+    {
+      "week": 4,
+      "focus": "Interior materials, furniture, kitchen and storage",
+      "output": "Detail a kitchen module and wardrobe."
+    },
+    {
+      "week": 5,
+      "focus": "Lighting, ceiling, flooring, wall finishes and services",
+      "output": "Prepare reflected ceiling and electrical layouts."
+    },
+    {
+      "week": 6,
+      "focus": "Interior working drawings, BOQ and execution",
+      "output": "Create a small interior drawing set and basic BOQ."
+    },
+    {
+      "week": 7,
+      "focus": "Bye-law framework, plot controls, FSI and setbacks",
+      "output": "Build a local authority compliance checklist."
+    },
+    {
+      "week": 8,
+      "focus": "Height, access, parking, fire and accessibility",
+      "output": "Review a sample building plan for compliance."
+    },
+    {
+      "week": 9,
+      "focus": "Sustainable architecture, materials and lifecycle",
+      "output": "Prepare a sustainable material comparison."
+    },
+    {
+      "week": 10,
+      "focus": "Climate analysis and passive strategies",
+      "output": "Prepare sun-path, wind and shading diagrams."
+    },
+    {
+      "week": 11,
+      "focus": "Active systems, energy, water and controls",
+      "output": "Create an integrated building systems diagram."
+    },
+    {
+      "week": 12,
+      "focus": "Integrated bungalow / residential project",
+      "output": "Present concept, drawings, compliance, sustainability and cost outline."
+    }
+  ],
+  "learningCycle": [
+    [
+      "Understand",
+      "Read the concept and identify where it is used in a real building."
+    ],
+    [
+      "Observe",
+      "Study at least two built examples and record what works and what does not."
+    ],
+    [
+      "Draw",
+      "Prepare plans, sections, elevations, details, diagrams or schedules."
+    ],
+    [
+      "Check",
+      "Verify dimensions, materials, climate response, safety, accessibility and regulations."
+    ],
+    [
+      "Present",
+      "Explain design intent through annotated drawings, diagrams, renders and a short rationale."
+    ]
+  ],
+  "projectHighlights": [
+    {
+      "title": "Residential bungalow / farmhouse",
+      "tag": "Architecture",
+      "focus": "Site analysis, zoning, plans, sections, elevations, passive design, landscape, water management, material palette and bye-law checks."
+    },
+    {
+      "title": "1BHK / 2BHK residential interior",
+      "tag": "Interiors",
+      "focus": "Furniture layouts, colour and material boards, lighting, ceiling plans, kitchen and wardrobe details, BOQ and execution sequence."
+    },
+    {
+      "title": "Small café or studio",
+      "tag": "Commercial",
+      "focus": "User and service flow, accessibility, seating, storage, lighting, materials, ventilation and acoustics."
+    },
+    {
+      "title": "Climate-responsive redesign",
+      "tag": "Performance",
+      "focus": "Solar exposure, ventilation, shading and envelope improvements, then compare passive-first and active-system options."
+    },
+    {
+      "title": "Bye-law compliance exercise",
+      "tag": "Regulatory",
+      "focus": "Authority, land use, setbacks, FSI, height, access, parking, fire safety and accessibility compliance matrix."
+    }
+  ],
+  "importantNote": "Building regulations change and vary by authority, plot category, road width, land use and building type. Always verify the latest official regulations and amendments for the exact project location. This learning resource is not a substitute for statutory review or approval."
+}

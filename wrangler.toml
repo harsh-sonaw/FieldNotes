@@ -1,0 +1,12 @@
+name = "FieldNotes"
+compatibility_date = "2026-11-29"
+
+[pages]
+build_output_dir = ""
+project_name = "FieldNotes"
+
+[[pages.functions]]
+exclude = ["assets/*", "*.pdf"]
+
+[observability]
+enabled = true

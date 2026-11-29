@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172a27">
+  <meta name="description" content="A structured architecture and design learning studio covering exterior architecture, interior design, building bye-laws, sustainability, and active and passive strategies.">
+  <title>Fieldnotes — Architecture & Design Study Studio</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="cursor-aura" aria-hidden="true"></div>
+  <div class="cursor-core" aria-hidden="true"></div>
+  <div class="page-progress"><span id="pageProgress"></span></div>
+  <svg class="click-trace" id="clickTrace" aria-hidden="true"><path id="tracePath" d=""/><circle id="traceDot" r="4" cx="0" cy="0"/></svg>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Fieldnotes home">
+      <span class="brand-mark"><img src="assets/mark.svg" alt=""></span>
+      <span><strong>FIELDNOTES</strong><small>ARCHITECTURE / DESIGN STUDIO</small></span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#home" data-route="home" class="active">Studio</a>
+      <a href="#exterior" data-route="exterior">Exterior</a>
+      <a href="#interior" data-route="interior">Interiors</a>
+      <a href="#bye-laws" data-route="bye-laws">Bye-laws</a>
+      <a href="#sustainable" data-route="sustainable">Sustainability</a>
+      <a href="#strategies" data-route="strategies">Design strategies</a>
+      <button class="nav-more" id="moreBtn" aria-expanded="false" aria-controls="moreMenu">More <span>⌄</span></button>
+      <div class="more-menu" id="moreMenu" hidden>
+        <a href="#practice" data-route="practice">Practice & projects</a>
+        <a href="#roadmap" data-route="roadmap">12-week roadmap</a>
+        <a href="#resources" data-route="resources">References</a>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="searchOpen" aria-label="Search syllabus" title="Search"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"/><path d="m16 16 4.4 4.4"/></svg></button>
+      <a class="header-cta" href="#roadmap">Build your path <span>↗</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="app" class="app-shell" tabindex="-1">
+    <!-- App pages are rendered from the included syllabus data. -->
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark"><img src="assets/mark.svg" alt=""></span><span><strong>FIELDNOTES</strong><small>STUDY THE BUILT WORLD</small></span></a>
+      <p>A learning system for better buildings, more thoughtful spaces and design that responds to place.</p>
+      <a href="#home" class="back-top">Back to top ↑</a>
+    </div>
+    <div class="footer-bottom"><span>© 2026 FIELDNOTES STUDY STUDIO</span><span>LEARN · OBSERVE · DRAW · TEST · REFINE</span><span>BUILT FROM THE ARCHITECTURE & DESIGN SYLLABUS</span></div>
+  </footer>
+
+  <div class="search-layer" id="searchLayer" hidden>
+    <div class="search-panel" role="dialog" aria-modal="true" aria-labelledby="searchTitle">
+      <div class="search-heading"><div><span class="eyebrow">QUICK FIND</span><h2 id="searchTitle">Search the syllabus</h2></div><button class="icon-button" id="searchClose" aria-label="Close search">×</button></div>
+      <label class="search-input-wrap"><span>⌕</span><input id="globalSearch" placeholder="Try ‘wall panelling’, ‘FSI’ or ‘daylight’…" autocomplete="off"></label>
+      <div class="search-results" id="searchResults"><p class="muted">Search across all learning topics, project exercises and references.</p></div>
+      <div class="search-foot"><span>ESC</span> TO CLOSE <span>↵</span> OPEN RESULT</div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
